@@ -1,13 +1,11 @@
-# Image Processing Labs
+# Image Processing 
 
-## Author
-
-**Farah Ayeb**, Networks and Telecommunications Engineering, INSAT.
+**Author:** **Farah Ayeb**, Networks and Telecommunications Engineering, INSAT.
 
 Three hands-on labs in Python, from loading an image to measuring how well a segmentation matches a ground-truth mask. 
 
 | Notebook | What it covers |
-|---|---|---|
+|---|---|
 | [01 — Basics](notebooks/01_Image_Processing_Basics.ipynb) | Load, display, save, grayscale, resize, crop, rotate, translate, color channels |
 | [02 — Histogram equalization](notebooks/02_Histogram_Equalization_and_Contrast_Enhancement.ipynb) | Global HE, AHE, CLAHE, and a reproduction of four methods on retinal images |
 | [03 — Segmentation](notebooks/03_Image_Segmentation_and_Evaluation.ipynb) | Edges, thresholding, k-means, region growing, then Jaccard and Dice on a labeled set |
