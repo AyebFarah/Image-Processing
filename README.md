@@ -1,14 +1,18 @@
 # Image Processing Labs
 
-Three hands-on labs in Python, from loading an image to measuring how well a segmentation matches a ground-truth mask. The notebooks are written in French. Figures below are taken from their saved outputs.
+## Author
 
-| Notebook | Lab | What it covers |
+**Farah Ayeb**, Networks and Telecommunications Engineering, INSAT.
+
+Three hands-on labs in Python, from loading an image to measuring how well a segmentation matches a ground-truth mask. 
+
+| Notebook | What it covers |
 |---|---|---|
-| [01 — Basics](notebooks/01_Image_Processing_Basics.ipynb) | TP1 | Load, display, save, grayscale, resize, crop, rotate, translate, color channels |
-| [02 — Histogram equalization](notebooks/02_Histogram_Equalization_and_Contrast_Enhancement.ipynb) | TP2 | Global HE, AHE, CLAHE, and a reproduction of four methods on retinal images |
-| [03 — Segmentation](notebooks/03_Image_Segmentation_and_Evaluation.ipynb) | TP3 | Edges, thresholding, k-means, region growing, then Jaccard and Dice on a labeled set |
+| [01 — Basics](notebooks/01_Image_Processing_Basics.ipynb) | Load, display, save, grayscale, resize, crop, rotate, translate, color channels |
+| [02 — Histogram equalization](notebooks/02_Histogram_Equalization_and_Contrast_Enhancement.ipynb) | Global HE, AHE, CLAHE, and a reproduction of four methods on retinal images |
+| [03 — Segmentation](notebooks/03_Image_Segmentation_and_Evaluation.ipynb) | Edges, thresholding, k-means, region growing, then Jaccard and Dice on a labeled set |
 
-## TP1 — OpenCV basics
+## 01 - OpenCV basics
 
 OpenCV reads color images as **BGR**. Matplotlib displays arrays as **RGB**, so a raw `cv2.imread` result looks wrong until the channels are swapped.
 
@@ -29,7 +33,7 @@ The rest of the lab treats an image as an array you can slice and transform:
 
 ![Original flower and the same image rotated by 45 degrees](docs/figures/01-rotation.png)
 
-## TP2 — Histogram equalization
+## 02 - Histogram equalization
 
 `vallee.png` is low contrast: most pixels sit in a narrow band of mid-to-light gray, and the cumulative distribution rises steeply. Global histogram equalization (`cv.equalizeHist`) spreads those intensities across the full range and makes the CDF much closer to a straight line.
 
@@ -78,7 +82,7 @@ HE and CHE are the same transform here, and both rewrite the image: MSE stays ar
 
 Original standard deviations: 75.56, 47.29, 55.59, 47.44.
 
-## TP3 — Segmentation and evaluation
+## 03 - Segmentation and evaluation
 
 ### Methods on three test images
 
@@ -181,8 +185,14 @@ Point `BASE_PATH` at a local `images/` and `verite_terrain/` tree if you run tha
 
 ## Stack
 
-Python, OpenCV, NumPy, pandas, SciPy, scikit-image, scikit-learn, Matplotlib, Pillow. TP3 was run in Google Colab.
+* Python 
+* OpenCV
+* NumPy
+* Pandas
+* SciPy
+* Scikit-image
+* Scikit-learn
+* Matplotlib
+* Pillow
 
-## Author
 
-Farah Ayeb — Networks and Telecommunications Engineering, INSAT.
